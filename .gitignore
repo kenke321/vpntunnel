@@ -1,0 +1,48 @@
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+vpn-client
+vpn-server
+vpn-server-linux
+client/vpn-client
+server/vpn-server
+server/vpn-server-linux
+
+# Distribution packages
+*.tar.gz
+dist/
+bin/
+offline/
+
+# Logs
+*.log
+
+# Configuration files with sensitive data
+config.json
+server/config.json
+client/config.json
+
+# Claude Code local settings
+.claude/settings.local.json
+.claude/memory/
+
+# Test and debug scripts (optional, keep if you want to share)
+# *.sh
+
+# Go build artifacts
+*.test
+*.out
+vendor/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# macOS
+.DS_Store

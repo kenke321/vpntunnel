@@ -1,0 +1,6 @@
+{
+  "listen": "127.0.0.1:1080",
+  "server_url": "wss://your-server.com/api/v1/stream",
+  "token": "your-secret-token-here",
+  "max_conns": 30
+}

@@ -1,0 +1,7 @@
+{
+  "listen": ":8443",
+  "cert_file": "",
+  "key_file": "",
+  "token": "your-secret-token-here",
+  "path": "/api/v1/stream"
+}
